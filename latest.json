@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "url": "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
-  "notes": "Визуалы теперь называются COPRUDES: вкладка, экран в игре и меню"
+  "notes": "Моды и визуалы качаются во временную папку: .jar.part больше не появляется в mods"
 }
