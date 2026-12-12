@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "url": "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
-  "notes": "Вкладка «Визуалы»: COPRUDES Visuals для 1.21.11 — мод ставится одной кнопкой и запускается"
+  "notes": "Визуалы теперь называются COPRUDES: вкладка, экран в игре и меню"
 }
