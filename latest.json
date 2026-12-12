@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "url": "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
-  "notes": "Ползунок ОЗУ ограничен физической памятью устройства, кнопка проверки обновлений"
+  "notes": "Сборки создателя: вкладка «Сборки» загружает сборки с сервера, у друга они появятся сами"
 }
