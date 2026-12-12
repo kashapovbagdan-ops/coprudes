@@ -1,5 +1,5 @@
 {
-  "version": "1.3.3",
+  "version": "1.4.0",
   "url": "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
-  "notes": "Сборки создателя: вкладка «Сборки» загружает сборки с сервера, у друга они появятся сами"
+  "notes": "Вкладка «Визуалы»: COPRUDES Visuals для 1.21.11 — мод ставится одной кнопкой и запускается"
 }
