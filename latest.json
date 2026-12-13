@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
-  "url": "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
-  "notes": "Моды и визуалы качаются во временную папку: .jar.part больше не появляется в mods"
+    "url":  "https://github.com/kashapovbagdan-ops/coprudes/releases/latest/download/COPRUDES-Setup.exe",
+    "version":  "1.4.3",
+    "notes":  "Обновлены визуалы COPRUDES: новый интерфейс в цветах лаунчера, иконки и водяной знак, исправлены ссылки"
 }
